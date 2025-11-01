@@ -1,0 +1,9 @@
+body { font-family: 'Roboto', sans-serif; }
+.card { border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+.btn { border-radius: 10px; transition: all 0.3s; }
+.btn:hover { transform: translateY(-2px); }
+.bg-primary { background: linear-gradient(45deg, #007bff, #0056b3) !important; }
+.bg-success { background: linear-gradient(45deg, #28a745, #1e7e34) !important; }
+.bg-warning { background: linear-gradient(45deg, #ffc107, #e0a800) !important; }
+.form-control { border-radius: 10px; }
+.alert { border-radius: 10px; }
